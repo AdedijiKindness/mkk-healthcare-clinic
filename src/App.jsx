@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { useScrollReveal } from './useScrollReveal.js'
 import { ArrowRight } from 'lucide-react'
 import {
   LuActivity,
@@ -59,6 +60,11 @@ const heroContent = {
     src: '/mkk-building-u.jpeg',
     alt: 'MKK Naturopathic and General Health Clinic building',
   },
+}
+
+const aboutLabImage = {
+  src: '/about-lab-diagnostics.jpg',
+  alt: 'MKK clinic staff using a laboratory microscope for diagnostic analysis',
 }
 
 const trustFigures = [
@@ -223,13 +229,18 @@ function WhyChooseUs() {
       className="why-choose"
       aria-labelledby="why-choose-heading"
     >
-      <div className="why-choose-panel">
+      <div className="why-choose-panel" data-aos="fade-up">
         <h2 id="why-choose-heading" className="why-choose-heading type-title">
           Why choose MKK Clinic?
         </h2>
         <ol className="why-choose-list">
           {whyChooseReasons.map((reason, index) => (
-            <li key={reason} className="why-choose-item">
+            <li
+              key={reason}
+              className="why-choose-item"
+              data-aos="fade-up"
+              data-aos-delay={80 + index * 50}
+            >
               <span className="why-choose-index" aria-hidden="true">
                 {String(index + 1).padStart(2, '0')}
               </span>
@@ -253,7 +264,7 @@ function AboutDirector() {
       aria-labelledby="director-heading"
     >
       <div className="director-layout">
-        <figure className="director-photo-wrap">
+        <figure className="director-photo-wrap" data-aos="zoom-in">
           <img
             src={clinicDirector.image}
             alt={clinicDirector.imageAlt}
@@ -263,7 +274,7 @@ function AboutDirector() {
             loading="lazy"
           />
         </figure>
-        <div className="director-copy">
+        <div className="director-copy" data-aos="fade-up" data-aos-delay="80">
           <p className="type-overline text-herbal">{clinicDirector.role}</p>
           <h2 id="director-heading" className="director-name type-title">
             {clinicDirector.name}
@@ -282,7 +293,7 @@ function MeetOurTeam() {
       className="team-section"
       aria-labelledby="team-heading"
     >
-      <header className="team-intro">
+      <header className="team-intro" data-aos="fade-up">
         <div className="team-intro-badge" aria-hidden="true">
           <LuUsers className="team-intro-badge-icon" strokeWidth={1.75} />
         </div>
@@ -296,8 +307,13 @@ function MeetOurTeam() {
       </header>
 
       <ul className="team-grid team-grid--duo">
-        {teamMembers.map((member) => (
-          <li key={member.id} className="team-card">
+        {teamMembers.map((member, index) => (
+          <li
+            key={member.id}
+            className="team-card"
+            data-aos="fade-up"
+            data-aos-delay={100 + index * 70}
+          >
             <figure className="team-card-figure">
               <img
                 src={member.image}
@@ -445,7 +461,7 @@ function SiteFooter() {
           </div>
         </div>
 
-        <div className="site-footer-brand-row">
+        <div className="site-footer-brand-row" data-aos="fade" data-aos-duration="480">
           <p id="footer-tagline" className="site-footer-tagline type-display">
             {footerTagline}
           </p>
@@ -496,7 +512,7 @@ function ContactSection() {
 
   return (
     <section id="contact" className="contact-section" aria-labelledby="contact-page-title">
-      <header className="contact-hero">
+      <header className="contact-hero" data-aos="fade-up">
         <nav className="contact-crumb" aria-label="Breadcrumb">
           <ol className="contact-crumb-list">
             <li className="contact-crumb-item">
@@ -517,7 +533,7 @@ function ContactSection() {
 
       <div className="contact-body">
         <div className="contact-layout">
-          <div className="contact-info">
+          <div className="contact-info" data-aos="fade-up" data-aos-delay="60">
             <h3 className="contact-info-title type-title">{clinicContact.introTitle}</h3>
             <p className="contact-info-lead type-body-sm text-ink-muted">{clinicContact.introBody}</p>
             <p className="contact-info-note type-body-sm text-ink-muted">
@@ -684,8 +700,13 @@ function ContactSection() {
 function ServicesCatalog() {
   return (
     <ul className="service-card-grid">
-      {healthcareServices.map(({ title, description, Icon }) => (
-        <li key={title} className="service-card">
+      {healthcareServices.map(({ title, description, Icon }, index) => (
+        <li
+          key={title}
+          className="service-card"
+          data-aos="fade-up"
+          data-aos-delay={60 + index * 55}
+        >
           <div className="service-card-icon" aria-hidden="true">
             <Icon className="service-card-icon-glyph" aria-hidden="true" />
           </div>
@@ -703,6 +724,7 @@ function ServicesCatalog() {
 
 export default function App() {
   const [menuOpen, setMenuOpen] = useState(false)
+  useScrollReveal()
 
   return (
     <div className="min-h-screen bg-page-mist">
@@ -860,7 +882,7 @@ export default function App() {
             className="grid gap-8 border-b border-line/70 py-14 sm:py-20 lg:grid-cols-[0.85fr_1.15fr] lg:gap-16 lg:py-24"
             aria-labelledby="about-heading"
           >
-            <div>
+            <div className="about-lead" data-aos="fade-up">
               <p className="type-overline mb-4 text-herbal">About us</p>
               <h2
                 id="about-heading"
@@ -868,9 +890,20 @@ export default function App() {
               >
                 Natural Healing, Right Here in Ibadan
               </h2>
+              <figure className="about-photo-wrap">
+                <img
+                  src={aboutLabImage.src}
+                  alt={aboutLabImage.alt}
+                  className="about-photo"
+                  width={720}
+                  height={960}
+                  loading="lazy"
+                  decoding="async"
+                />
+              </figure>
             </div>
 
-            <div className="lg:justify-self-end">
+            <div className="lg:justify-self-end" data-aos="fade-up" data-aos-delay="90">
               <p className="type-body measure text-ink">
                 We are Certified Naturopathic Doctors and Integrative Healthcare Practitioners, Public Health Practitioners, trained locally and internationally, committed to promoting science-based natural health and integrative healthcare approaches.
               </p>
@@ -882,6 +915,8 @@ export default function App() {
                 id="additional-benefit"
                 className="about-benefit"
                 aria-labelledby="additional-benefit-heading"
+                data-aos="fade-up"
+                data-aos-delay="140"
               >
                 <div className="about-benefit-surface">
                   <div className="about-benefit-head">
@@ -906,7 +941,7 @@ export default function App() {
             aria-labelledby="services-heading"
           >
             <div className="services-intro mb-10 flex flex-col gap-6 sm:mb-12 sm:flex-row sm:items-center sm:justify-between sm:gap-8 lg:mb-14 lg:gap-12">
-              <div className="max-w-xl">
+              <div className="max-w-xl" data-aos="fade-up">
                 <h2
                   id="services-heading"
                   className="type-title text-[clamp(1.75rem,3vw+0.5rem,2.75rem)]"
@@ -920,6 +955,8 @@ export default function App() {
               <a
                 href="#consultation"
                 className="type-ui press-scale inline-flex min-h-[44px] w-full shrink-0 items-center justify-center rounded-full bg-herbal px-6 py-3 font-semibold text-white shadow-[0_2px_6px_rgba(24,28,25,0.08)] transition-colors hover:bg-herbal-dark sm:w-auto"
+                data-aos="fade-up"
+                data-aos-delay="70"
               >
                 Book a Consultation
                 <ArrowRight className="ml-2 h-4 w-4" strokeWidth={2} aria-hidden="true" />

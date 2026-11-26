@@ -41,6 +41,7 @@
   --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
   --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
   --duration-press: 160ms;
+  --duration-aos: 560ms;
 }
 
 html {
@@ -669,6 +670,62 @@ h2 {
   margin: 1.25rem 0 0;
   line-height: 1.65;
   text-wrap: pretty;
+}
+
+/* About — lab photo */
+.about-lead {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.about-photo-wrap {
+  margin: 1.5rem 0 0;
+  width: 100%;
+  max-width: 22rem;
+}
+
+@media (min-width: 640px) {
+  .about-photo-wrap {
+    margin-top: 1.75rem;
+    max-width: 26rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .about-photo-wrap {
+    margin-top: 2rem;
+    max-width: none;
+  }
+}
+
+.about-photo {
+  display: block;
+  width: 100%;
+  max-height: min(72vw, 22rem);
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  object-position: center 35%;
+  border-radius: 1.25rem;
+  box-shadow:
+    0 16px 40px rgba(24, 28, 25, 0.09),
+    0 3px 10px rgba(24, 28, 25, 0.05);
+  outline: 1px solid oklch(0 0 0 / 0.08);
+  outline-offset: -1px;
+}
+
+@media (min-width: 640px) {
+  .about-photo {
+    max-height: 24rem;
+    border-radius: 1.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .about-photo {
+    max-height: 28rem;
+    object-position: center 32%;
+  }
 }
 
 /* About — additional benefit (frosted inset, editorial) */
@@ -1687,6 +1744,44 @@ a.contact-channel-value {
   text-wrap: balance;
 }
 
+/* Scroll reveal (AOS-style, intersection-driven) */
+[data-aos] {
+  opacity: 0;
+  transition-property: opacity, transform;
+  transition-duration: var(--aos-duration, var(--duration-aos));
+  transition-timing-function: var(--ease-out);
+  transition-delay: var(--aos-delay, 0ms);
+}
+
+[data-aos='fade-up'] {
+  transform: translateY(14px);
+}
+
+[data-aos='fade-down'] {
+  transform: translateY(-10px);
+}
+
+[data-aos='fade-right'] {
+  transform: translateX(14px);
+}
+
+[data-aos='fade-left'] {
+  transform: translateX(-14px);
+}
+
+[data-aos='fade'] {
+  transform: none;
+}
+
+[data-aos='zoom-in'] {
+  transform: scale(0.97);
+}
+
+[data-aos].aos-animate {
+  opacity: 1;
+  transform: none;
+}
+
 /* Animations */
 @keyframes rise {
   from { opacity: 0; transform: translateY(12px); }
@@ -1958,6 +2053,12 @@ a.contact-channel-value {
 }
 
 @media (prefers-reduced-motion: reduce) {
+  [data-aos] {
+    opacity: 1;
+    transform: none;
+    transition: opacity 200ms var(--ease-out);
+  }
+
   .rise, .rise-stagger, .fade-in, .scale-in, .slide-in-right,
   .float-slow, .animate-float-slow, .reveal-image img,
   .sticky-bar-enter {
