@@ -3,9 +3,9 @@ import { useScrollReveal } from './useScrollReveal.js'
 import { ArrowRight } from 'lucide-react'
 import {
   LuActivity,
+  LuBrain,
   LuDroplets,
   LuEye,
-  LuGraduationCap,
   LuHandHeart,
   LuHeartHandshake,
   LuLeaf,
@@ -53,7 +53,7 @@ const heroContent = {
   titleLine1: 'Science-based Natural',
   titleLine2: 'Integrative Healthcare',
   lead:
-    'Certified naturopathic doctors delivering science-based, patient-centred care that treats the root cause, not just the symptoms. Online and physical consultations available.',
+    'Certified naturopathic doctors and integrative Healthcare Practitioners delivering science-based, patient-centred care that treats the root cause, not just the symptoms. Online and physical consultations available.',
   primaryCta: { label: 'Book a Consultation', href: '#consultation' },
   secondaryCta: { label: 'Our Services', href: '#services' },
   image: {
@@ -99,15 +99,15 @@ const clinicContact = {
   },
   emails: [
     {
-      display: 'info@mkknaturalmedicine.com',
-      href: 'mailto:info@mkknaturalmedicine.com',
+      display: 'info@mkknaturalhealthcare.com',
+      href: 'mailto:info@mkknaturalhealthcare.com',
     },
     {
-      display: 'mkkacademy1@gmail.com',
-      href: 'mailto:mkkacademy1@gmail.com',
+      display: 'mkknaturalhealthcare@gmail.com',
+      href: 'mailto:mkknaturalhealthcare@gmail.com',
     },
   ],
-  primaryEmail: 'info@mkknaturalmedicine.com',
+  primaryEmail: 'info@mkknaturalhealthcare.com',
   address: {
     label: 'Address',
     display:
@@ -144,7 +144,7 @@ const clinicDirector = {
   role: 'Clinic director',
   name: 'Dr. Mayowa Oluwafemi Kilanko MKK',
   bio:
-    'An accomplished polymath and multidisciplinary professional, a Certified Naturopathic Doctor and Integrative Healthcare Practitioner, Public Health Practitioner, and Mental Health Therapist. Academically and professionally trained in Nigeria and abroad, with expertise in Real Estate. President of the Natural and General Healthcare Practitioners Association of Nigeria (NGHPA), a member of the Nigerian Council of Physicians of Natural Medicine (NCPNM), and M.APCIMP. An instructor, mentor, and author.',
+    'An accomplished polymath and multidisciplinary professional, a Certified Naturopathic Doctor and Integrative Healthcare Practitioner, Public Health Practitioner, and Mental Health Therapist. Academically and professionally trained in Nigeria and abroad. President of the Natural and General Healthcare Practitioners Association of Nigeria (NGHPA), a member of the Nigerian Council of Physicians of Natural Medicine (NCPNM), and M.APCIMP. An instructor, mentor, and author.',
   image: '/president.png',
   imageAlt: 'Dr. Mayowa Oluwafemi Kilanko MKK, Clinic Director',
 }
@@ -155,7 +155,7 @@ const teamMembers = [
     department: 'CEO & Director',
     name: clinicDirector.name,
     credentials:
-      'Certified Naturopathic Doctor and Integrative Healthcare Practitioner. Public Health Practitioner.',
+      'Certified Naturopathic Doctor and Integrative Healthcare Practitioner. Public Health Practitioner. Mental Health & Addiction Therapist.',
     image: '/president.png',
     imageAlt: 'Dr. Mayowa Oluwafemi Kilanko MKK, CEO and Director of MKK Clinic',
     links: [
@@ -220,6 +220,12 @@ const healthcareServices = [
     description: 'Preventive check-ins, wellness coaching, and everyday health maintenance.',
     Icon: LuLeaf,
   },
+  {
+    title: 'Mental Health & Addiction Therapy',
+    description:
+      'Confidential counselling and recovery support for emotional wellbeing, substance use, and sustainable change—integrated with your wider care plan.',
+    Icon: LuBrain,
+  },
 ]
 
 function WhyChooseUs() {
@@ -252,9 +258,6 @@ function WhyChooseUs() {
     </section>
   )
 }
-
-const additionalBenefitCopy =
-  'MPA certificate + UK university-accredited and global CPD-certified qualifications, enhancing local and international employment opportunities.'
 
 function AboutDirector() {
   return (
@@ -905,31 +908,11 @@ export default function App() {
 
             <div className="lg:justify-self-end" data-aos="fade-up" data-aos-delay="90">
               <p className="type-body measure text-ink">
-                We are Certified Naturopathic Doctors and Integrative Healthcare Practitioners, Public Health Practitioners, trained locally and internationally, committed to promoting science-based natural health and integrative healthcare approaches.
+                We are Certified Naturopathic Doctors and Integrative Healthcare Practitioners, Public Health Practitioners, Mental Health and Addiction Therapists, trained locally and internationally, committed to promoting science-based natural health and integrative healthcare approaches.
               </p>
               <p className="type-body-sm measure mt-6 text-ink-muted">
                 At MKK Naturopathic & General Health Clinic Ltd, we do not focus merely on treating symptoms. We adopt a holistic, patient-centred approach, seeking to understand and address the underlying factors and root causes contributing to various illnesses, rather than concentrating on symptoms alone. We consider the overall health and well-being of each individual while promoting responsible, evidence-informed healthcare practices. We also promote public health awareness and disease prevention.
               </p>
-
-              <aside
-                id="additional-benefit"
-                className="about-benefit"
-                aria-labelledby="additional-benefit-heading"
-                data-aos="fade-up"
-                data-aos-delay="140"
-              >
-                <div className="about-benefit-surface">
-                  <div className="about-benefit-head">
-                    <span className="about-benefit-mark" aria-hidden="true">
-                      <LuGraduationCap className="about-benefit-mark-icon" strokeWidth={2} />
-                    </span>
-                    <h3 id="additional-benefit-heading" className="about-benefit-title">
-                      Additional benefit
-                    </h3>
-                  </div>
-                  <p className="about-benefit-text type-body-sm measure">{additionalBenefitCopy}</p>
-                </div>
-              </aside>
             </div>
           </section>
 
