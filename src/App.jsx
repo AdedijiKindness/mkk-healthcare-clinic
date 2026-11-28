@@ -49,7 +49,7 @@ function HeroLeaf() {
 }
 
 const heroContent = {
-  eyebrow: 'Naturopathic & integrative care · Ibadan',
+  eyebrow: 'Naturopathic & integrative healthcare · Ibadan',
   titleLine1: 'Science-based Natural',
   titleLine2: 'Integrative Healthcare',
   lead:
@@ -145,7 +145,7 @@ const clinicDirector = {
   name: 'Dr. Mayowa Oluwafemi Kilanko MKK',
   bio:
     'An accomplished polymath and multidisciplinary professional, a Certified Naturopathic Doctor and Integrative Healthcare Practitioner, Public Health Promoter, and Mental Health Therapist. Academically and professionally trained in Nigeria and abroad. President of the Natural and General Healthcare Practitioners Association of Nigeria (NGHPA), a member of the Nigerian Council of Physicians of Natural Medicine (NCPNM), and M.APCIMP. An instructor, mentor, and author.',
-  image: '/president.png',
+  image: '/ceo.jpeg',
   imageAlt: 'Dr. Mayowa Oluwafemi Kilanko MKK, Clinic Director',
 }
 
