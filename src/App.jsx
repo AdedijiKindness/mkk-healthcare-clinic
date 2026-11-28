@@ -144,7 +144,7 @@ const clinicDirector = {
   role: 'Clinic director',
   name: 'Dr. Mayowa Oluwafemi Kilanko MKK',
   bio:
-    'An accomplished polymath and multidisciplinary professional, a Certified Naturopathic Doctor and Integrative Healthcare Practitioner, Public Health and Mental Health Consultant. Academically and professionally trained in Nigeria and abroad. President of the Natural and General Healthcare Practitioners Association of Nigeria (NGHPA), a member of the Nigerian Council of Physicians of Natural Medicine (NCPNM), and M.APCIMP. An instructor, mentor, and author.',
+    'An accomplished polymath and multidisciplinary professional, a Certified Naturopathic Doctor and Integrative Healthcare Practitioner, Public Health Promoter, and Mental Health Therapist. Academically and professionally trained in Nigeria and abroad. President of the Natural and General Healthcare Practitioners Association of Nigeria (NGHPA), a member of the Nigerian Council of Physicians of Natural Medicine (NCPNM), and M.APCIMP. An instructor, mentor, and author.',
   image: '/president.png',
   imageAlt: 'Dr. Mayowa Oluwafemi Kilanko MKK, Clinic Director',
 }
@@ -155,7 +155,7 @@ const teamMembers = [
     department: 'CEO & Director',
     name: clinicDirector.name,
     credentials:
-      'Certified Naturopathic Doctor and Integrative Healthcare Practitioner. Public Health and Mental Health Consultant.',
+      'Certified Naturopathic Doctor and Integrative Healthcare Practitioner. Public Health Promoter. Mental Health & Addiction Therapist.',
     image: '/ceo.jpeg',
     imageAlt: 'Dr. Mayowa Oluwafemi Kilanko MKK, CEO and Director of MKK Clinic',
     links: [
@@ -221,9 +221,9 @@ const healthcareServices = [
     Icon: LuLeaf,
   },
   {
-    title: 'Public Health and Mental Health Consulting',
+    title: 'Mental Health & Addiction Therapy',
     description:
-      'Confidential consulting and recovery support for emotional wellbeing, substance use, and sustainable change—integrated with your wider care plan.',
+      'Confidential counselling and recovery support for emotional wellbeing, substance use, and sustainable change—integrated with your wider care plan.',
     Icon: LuBrain,
   },
 ]
@@ -669,7 +669,7 @@ function ContactSection() {
                   name="contact"
                   type="text"
                   className="contact-input"
-                  autoComplete="email"
+                    autoComplete="email"
                   inputMode="text"
                   required
                 />
@@ -769,7 +769,7 @@ export default function App() {
             onClick={() => setMenuOpen((open) => !open)}
           >
             <svg width="22" height="22" viewBox="0 0 22 22" fill="none" aria-hidden="true">
-              <path d="M3 6H19M3 11H19M3 16H19" stroke="currentColor" strokeWidth={1.8} strokeLinecap="round" />
+              <path d="M3 6H19M3 11H19M3 16H19" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
             </svg>
           </button>
         </nav>
@@ -908,10 +908,10 @@ export default function App() {
 
             <div className="lg:justify-self-end" data-aos="fade-up" data-aos-delay="90">
               <p className="type-body measure text-ink">
-                We are Certified Naturopathic Doctors and Integrative Healthcare Practitioners, Public Health and Mental Health Consultants, trained locally and internationally, committed to promoting science-based natural health and integrative healthcare approaches.
+                We are Certified Naturopathic Doctors and Integrative Healthcare Practitioners, Public Health Promoters, Mental Health and Addiction Therapists, trained locally and internationally, committed to promoting science-based natural health and integrative healthcare approaches.
               </p>
               <p className="type-body-sm measure mt-6 text-ink-muted">
-                At MKK Naturopathic & General Health Clinic Ltd, we do not focus merely on treating symptoms. We adopt a holistic, patient-centred approach, seeking to understand and address the underlying factors and root causes contributing to various illnesses, rather than concentrating on symptoms alone. We consider the overall health and well-being of each individual while promoting responsible, evidence-informed healthcare practices. We also promote public health awareness and disease prevention, including Public Health and Mental Health Consulting.
+                At MKK Naturopathic & General Health Clinic Ltd, we do not focus merely on treating symptoms. We adopt a holistic, patient-centred approach, seeking to understand and address the underlying factors and root causes contributing to various illnesses, rather than concentrating on symptoms alone. We consider the overall health and well-being of each individual while promoting responsible, evidence-informed healthcare practices. We also promote public health awareness and disease prevention, including Mental Health and Addiction Therapy.
               </p>
             </div>
           </section>
