@@ -144,7 +144,7 @@ const clinicDirector = {
   role: 'Clinic director',
   name: 'Dr. Mayowa Oluwafemi Kilanko MKK',
   bio:
-    'An accomplished polymath and multidisciplinary professional, a Certified Naturopathic Doctor and Integrative Healthcare Practitioner, Public Health Practitioner, and Mental Health Therapist. Academically and professionally trained in Nigeria and abroad. President of the Natural and General Healthcare Practitioners Association of Nigeria (NGHPA), a member of the Nigerian Council of Physicians of Natural Medicine (NCPNM), and M.APCIMP. An instructor, mentor, and author.',
+    'An accomplished polymath and multidisciplinary professional, a Certified Naturopathic Doctor and Integrative Healthcare Practitioner, Public Health Promoter, and Mental Health Therapist. Academically and professionally trained in Nigeria and abroad. President of the Natural and General Healthcare Practitioners Association of Nigeria (NGHPA), a member of the Nigerian Council of Physicians of Natural Medicine (NCPNM), and M.APCIMP. An instructor, mentor, and author.',
   image: '/president.png',
   imageAlt: 'Dr. Mayowa Oluwafemi Kilanko MKK, Clinic Director',
 }
@@ -155,8 +155,8 @@ const teamMembers = [
     department: 'CEO & Director',
     name: clinicDirector.name,
     credentials:
-      'Certified Naturopathic Doctor and Integrative Healthcare Practitioner. Public Health Practitioner. Mental Health & Addiction Therapist.',
-    image: '/president.png',
+      'Certified Naturopathic Doctor and Integrative Healthcare Practitioner. Public Health Promoter. Mental Health & Addiction Therapist.',
+    image: '/ceo.jpeg',
     imageAlt: 'Dr. Mayowa Oluwafemi Kilanko MKK, CEO and Director of MKK Clinic',
     links: [
       { label: 'WhatsApp', href: clinicContact.phone.whatsappHref, Icon: LuMessageCircle },
@@ -736,7 +736,7 @@ export default function App() {
           <a href="#home" className="site-header-brand-link" aria-label="MKK Naturopathic and General Health Clinic home">
             <BrandMark />
             <span className="site-header-brand">
-              MKK NATUROPATHIC &amp; GENERAL HEALTH CLINIC
+              MKK NATUROPATHIC &amp; GENERAL HEALTH CLINIC LTD
             </span>
           </a>
 
@@ -908,10 +908,10 @@ export default function App() {
 
             <div className="lg:justify-self-end" data-aos="fade-up" data-aos-delay="90">
               <p className="type-body measure text-ink">
-                We are Certified Naturopathic Doctors and Integrative Healthcare Practitioners, Public Health Practitioners, Mental Health and Addiction Therapists, trained locally and internationally, committed to promoting science-based natural health and integrative healthcare approaches.
+                We are Certified Naturopathic Doctors and Integrative Healthcare Practitioners, Public Health Promoters, Mental Health and Addiction Therapists, trained locally and internationally, committed to promoting science-based natural health and integrative healthcare approaches.
               </p>
               <p className="type-body-sm measure mt-6 text-ink-muted">
-                At MKK Naturopathic & General Health Clinic Ltd, we do not focus merely on treating symptoms. We adopt a holistic, patient-centred approach, seeking to understand and address the underlying factors and root causes contributing to various illnesses, rather than concentrating on symptoms alone. We consider the overall health and well-being of each individual while promoting responsible, evidence-informed healthcare practices. We also promote public health awareness and disease prevention.
+                At MKK Naturopathic & General Health Clinic Ltd, we do not focus merely on treating symptoms. We adopt a holistic, patient-centred approach, seeking to understand and address the underlying factors and root causes contributing to various illnesses, rather than concentrating on symptoms alone. We consider the overall health and well-being of each individual while promoting responsible, evidence-informed healthcare practices. We also promote public health awareness and disease prevention, including Mental Health and Addiction Therapy.
               </p>
             </div>
           </section>
