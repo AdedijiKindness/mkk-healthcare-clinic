@@ -14,6 +14,7 @@ import {
   LuMessageCircle,
   LuPhone,
   LuShieldPlus,
+  LuStethoscope,
   LuUsers,
   LuWind,
 } from 'react-icons/lu'
@@ -30,12 +31,14 @@ const navLinks = [
 
 function BrandMark() {
   return (
-    <svg width="22" height="22" viewBox="0 0 22 22" fill="none" aria-hidden="true">
-      <rect width="22" height="22" rx="5" fill="#2F7A4B" />
-      <path d="M7 16V8.25L11 5.75L15 8.25V16" stroke="#F7F5EF" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M8.9 16V10.5H13.1V16" stroke="#F7F5EF" strokeWidth="2" strokeLinejoin="round" />
-      <path d="M7 12H15" stroke="#D98E2B" strokeWidth="1.6" strokeLinecap="round" />
-    </svg>
+    <img
+      src="/logo-clinic.png"
+      alt=""
+      width={40}
+      height={40}
+      className="site-header-logo"
+      aria-hidden="true"
+    />
   )
 }
 
@@ -226,6 +229,12 @@ const healthcareServices = [
       'Confidential counselling and recovery support for emotional wellbeing, substance use, and sustainable change—integrated with your wider care plan.',
     Icon: LuBrain,
   },
+  {
+    title: 'Enlarged Prostate, Uvulitis & Tonsillitis Care',
+    description:
+      'Targeted support for prostate enlargement, uvulitis, and tonsillitis, with follow-up as part of whole-person care.',
+    Icon: LuStethoscope,
+  },
 ]
 
 function WhyChooseUs() {
@@ -357,25 +366,13 @@ function MeetOurTeam() {
 
 function FooterBrandMark() {
   return (
-    <svg
+    <img
+      src="/logo-clinic.png"
+      alt="MKK Naturopathic and General Health Clinic"
+      width={112}
+      height={112}
       className="footer-brand-mark"
-      width="88"
-      height="88"
-      viewBox="0 0 22 22"
-      fill="none"
-      aria-hidden="true"
-    >
-      <rect width="22" height="22" rx="5" fill="#2F7A4B" />
-      <path
-        d="M7 16V8.25L11 5.75L15 8.25V16"
-        stroke="#F7F5EF"
-        strokeWidth="2"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-      />
-      <path d="M8.9 16V10.5H13.1V16" stroke="#F7F5EF" strokeWidth="2" strokeLinejoin="round" />
-      <path d="M7 12H15" stroke="#D98E2B" strokeWidth="1.6" strokeLinecap="round" />
-    </svg>
+    />
   )
 }
 
